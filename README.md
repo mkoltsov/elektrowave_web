@@ -44,29 +44,33 @@ Add one object to the `mixes` array, for example:
 
 No HTML edits or helper scripts are needed to add a mix or change these links.
 
-## Visual direction: Night Signal
+## Visual direction: Swiss Terminal
 
-The first `:root` block in `styles.css`, labelled **THEME: Night Signal**, is the
-single visual configuration. Replace its custom-property values to swap the
-direction without editing HTML, JavaScript or mix content. Structural and
-responsive rules below it consume the same tokens.
+The owner-approved hybrid from mock11 is applied to the full site: cream,
+black Swiss typography, cobalt-blue accents and record graphic, and local
+monospace for metadata. Body copy, headings and buttons remain sans-serif.
+The cursor is a **thin bar**, and the mobile eyebrow is left-aligned.
 
-- Palette: `--ink`, `--paper`, `--muted`, `--line`, `--accent` and its hover,
-  soft and border variants.
+The first `:root` block in `styles.css`, labelled **THEME: Swiss Terminal**, is
+the visual configuration. Structural and responsive rules consume its tokens:
+
+- Palette: `--ink` (canvas), `--paper` (text), `--muted`, `--line`, `--accent`
+  and its variants.
 - Typography: `--font`, `--font-display`, `--mono`, `--text-*`, `--weight-*`,
-  `--tracking-*` and `--leading-*`. The default uses geometric system fonts;
-  no font download is needed.
-- Hero: `--hero-effect-mask`, colour, inset, opacity and animation. Night Signal
-  uses the original local `assets/waveform.svg` as a thin cyan mask with a slow
-  opacity breath. The original hero illustration can be shown with
-  `--hero-art-display`; the default keeps it hidden.
-- Cards: `--card-surface`, `--card-border`, `--card-radius`, `--card-shadow`
-  and their hero/mix/support overrides. Artwork filters, button styles and focus
-  treatment are also tokens. Existing SVG cover art remains content; the
-  `--card-art-filter` and `--brand-filter` tokens control its presentation.
+  `--tracking-*` and `--leading-*`. All fonts are local/system fallbacks.
+- Hero/cursor: `--hero-art-display`, the blue record asset, and `--cursor-*`
+  for the slim blinking bar. Reduced motion makes it static.
+- Cards: `--card-*` and hero/mix/support overrides; artwork and focus treatment
+  have separate tokens. The existing mix covers remain unchanged content,
+  preserving the descriptions in the unchanged `mixes.json`.
 
-Reduced-motion preferences always disable animation and transitions, including
-after a theme swap. There is no runtime theme switcher or saved preference.
+Mix selection metadata displays filename-style labels derived from the existing
+IDs. Mix titles and data stay unchanged. Page controls have blue focus rings;
+controls over dark cover artwork use a contrasting light ring.
+
+The header logo, favicon, hero record and 1200×630 social card match the hybrid.
+There is no runtime theme switcher or saved preference. All existing site
+sections, anchors and click-to-load player behavior are retained.
 
 ## Playback and privacy
 
@@ -125,7 +129,7 @@ command or dependency installation was run to build this site.
    source hostnames.** Therefore the www rule above must be configured in
    Cloudflare, not represented as an unsupported host rule in that file. An
    unconditional `/*` apex redirect would cause a redirect loop and is not used.
-4. In Cloudflare Email Routing, configure `hello@elektrowave.net` to forward to
+4. In Cloudflare Email Routing, configure `misha@elektrowave.net` to forward to
    the owner's chosen mailbox, complete destination verification, and apply the
    DNS records Cloudflare requests. Test delivery and replies. Bookings use that
    same address. No mailbox or routing account was created here.
@@ -150,12 +154,13 @@ email routing and real media remain launch checks, not locally proven services.
 
 ## Local verification
 
-The saved viewport screenshots are in `screenshots/`. `checks/results.json`
+The final viewport screenshots are `screenshots/final-mobile-375.png` and
+`screenshots/final-desktop-1440.png`; matching 404 captures also use `final-`. `checks/results.json`
 records the actual functional/browser checks. The check scripts use existing
 Python tooling and attach only to a new tab in the already-running managed
 Brave at `127.0.0.1:9222`; they never launch another browser/profile. They do not
 need to run or be installed to serve the site. See `DONE.md` for exact results,
-review status, the local commit and remaining TODOs.
+review status (`checks/REVIEW-FINAL.md`), the local commit and remaining TODOs.
 
 Official references checked:
 

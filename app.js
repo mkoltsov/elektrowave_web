@@ -100,7 +100,7 @@ function bindSocialLinks(links) {
       anchor.title = 'Coming soon';
       anchor.addEventListener('click', event => {
         event.preventDefault();
-        announce('This link is coming soon. Say hello at hello@elektrowave.net.');
+        announce('This link is coming soon. Say hello at misha@elektrowave.net.');
       });
     }
   }
@@ -240,7 +240,7 @@ function createMix(mix, index) {
   if (mix.sample) play.append(element('span', 'mix-preview', 'Preview selection'));
   media.append(play);
   const meta = element('div', 'mix-meta');
-  meta.append(element('span', 'mix-number', `Selection ${String(index + 1).padStart(3, '0')}`));
+  meta.append(element('span', 'mix-number', `${mix.id.replace(/-/g, '_')}.mix`));
   const date = element('time');
   date.dateTime = mix.date;
   date.textContent = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${mix.date}T12:00:00Z`));
@@ -298,7 +298,7 @@ async function init() {
     });
     document.documentElement.dataset.ready = 'true';
   } catch {
-    list.replaceChildren(element('p', 'notice', 'The selections are temporarily unavailable. Please try again later, or say hello at hello@elektrowave.net.'));
+    list.replaceChildren(element('p', 'notice', 'The selections are temporarily unavailable. Please try again later, or say hello at misha@elektrowave.net.'));
     document.getElementById('local-slot').textContent = 'See the Berlin reference time';
     latestButton.disabled = false;
     latestButton.addEventListener('click', () => announce('The mixes are temporarily unavailable. Please try again later.'));
