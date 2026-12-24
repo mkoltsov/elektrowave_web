@@ -20,6 +20,21 @@
   },
   "mixes": [
     {
+      "id": "2026-12-23-minimal-b",
+      "title": "Umstead | Minimal",
+      "date": "2026-12-23",
+      "description": "Named for William B. Umstead State Park, this minimal session takes its cue from woodland paths and the space between footsteps. Subtle movement for the hours in between.",
+      "tags": [
+        "Minimal",
+        "Electronic",
+        "DJ Mix"
+      ],
+      "cover": "assets/mix-02.svg",
+      "coverAlt": "Elektrowave electronic music sleeve",
+      "sample": false,
+      "mixcloudUrl": "https://www.mixcloud.com/elektrowave/umstead-minimal/"
+    },
+    {
       "id": "2026-12-23-minimal-a",
       "title": "Eno River | Minimal",
       "date": "2026-12-23",
