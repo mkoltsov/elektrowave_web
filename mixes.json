@@ -1,0 +1,20 @@
+{
+  "_TODO": "This is the single content/config file. Replace every TODO URL below with an owned destination. The three mixes, artwork titles/dates, bio and Friday slot are previews: replace/confirm them before publishing. Set sample:false on real mixes and schedule.confirmed:true only after confirming the slot.",
+  "station": {
+    "bio": "Elektrowave is an independent electronic-music project run by a DJ in the US, with an ear turned toward the late hours in Europe. A space for considered selections, patient blends, and finding something you didn’t know you needed to hear."
+  },
+  "links": {
+    "mixcloud": "TODO_MIXCLOUD_PROFILE_URL",
+    "twitch": "TODO_TWITCH_CHANNEL_URL",
+    "instagram": "TODO_INSTAGRAM_PROFILE_URL",
+    "discord": "TODO_DISCORD_INVITE_URL",
+    "kofi": "TODO_KOFI_PAGE_URL",
+    "patreon": "TODO_PATREON_PAGE_URL"
+  },
+  "schedule": { "dayOfWeek": 5, "hour": 21, "minute": 0, "timeZone": "Europe/Berlin", "confirmed": false },
+  "mixes": [
+    { "id": "after-hours", "title": "After hours", "mixcloudUrl": "TODO_MIXCLOUD_MIX_URL_01", "date": "2026-12-20", "tags": ["Hypnotic techno", "Late hours"], "cover": "assets/mix-01.svg", "coverAlt": "Displaced cyan phase rings on a near-black record sleeve", "sample": true },
+    { "id": "a-deeper-state", "title": "A deeper state", "mixcloudUrl": "TODO_MIXCLOUD_MIX_URL_02", "date": "2026-12-13", "tags": ["Deep house", "Slow burners"], "cover": "assets/mix-02.svg", "coverAlt": "A folded field of cyan signal lines on a near-black record sleeve", "sample": true },
+    { "id": "before-sunrise", "title": "Before sunrise", "mixcloudUrl": "TODO_MIXCLOUD_MIX_URL_03", "date": "2026-12-06", "tags": ["Electro", "Leftfield"], "cover": "assets/mix-03.svg", "coverAlt": "Crossing cyan orbital ellipses on a near-black record sleeve", "sample": true }
+  ]
+}

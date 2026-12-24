@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090c0c">
+  <title>Elektrowave — independent electronic radio</title>
+  <meta name="description" content="Electronic music for the hours in between. Discover independent DJ mixes, find the next session, and tune into Elektrowave.">
+  <link rel="canonical" href="https://elektrowave.net/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Elektrowave">
+  <meta property="og:title" content="Elektrowave — independent electronic radio">
+  <meta property="og:description" content="Electronic music for the hours in between. Independent DJ mixes, open frequencies, good company.">
+  <meta property="og:url" content="https://elektrowave.net/">
+  <meta property="og:image" content="https://elektrowave.net/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Elektrowave wordmark and an original cyan signal drawing on black.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Elektrowave — independent electronic radio">
+  <meta name="twitter:description" content="Electronic music for the hours in between.">
+  <meta name="twitter:image" content="https://elektrowave.net/assets/og-image.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header shell">
+    <a class="brand" href="#" aria-label="Elektrowave home"><img src="assets/logo.svg" width="202" height="44" alt="elektrowave"></a>
+    <nav aria-label="Main navigation">
+      <a href="#mixes">Mixes</a>
+      <a href="#about">About</a>
+      <a href="#community">Connect <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" aria-labelledby="station-title">
+      <div class="hero-copy">
+        <p class="signal-label"><span class="signal-dot" aria-hidden="true"></span> Independent electronic radio</p>
+        <h1 id="station-title"><span>elektro</span><span>wave<span class="wordmark-stop" aria-hidden="true">.</span></span></h1>
+        <p class="tagline">Electronic music for the hours in between.</p>
+        <div class="hero-actions">
+          <button class="button button-primary" id="listen-latest" type="button" aria-controls="mix-list">
+            <svg aria-hidden="true" width="15" height="17" viewBox="0 0 15 17"><path d="M1 1 14 8.5 1 16Z" fill="currentColor"/></svg>
+            Listen to the latest
+          </button>
+          <span class="hero-aside">Take the long way home.</span>
+        </div>
+      </div>
+      <div class="hero-record">
+        <div class="record-top"><span>On the turntable</span><span class="preview-label" id="hero-preview">Preview</span></div>
+        <div class="signal-art" aria-hidden="true">
+          <div class="signal-orbit"></div>
+          <img src="assets/hero-art.svg" width="800" height="800" alt="" fetchpriority="high">
+          <span class="record-center">ew</span>
+        </div>
+        <div class="record-bottom"><div><span class="small-label" id="hero-episode">Selection 001</span><p id="hero-mix-title">After hours</p></div><span class="record-arrow" aria-hidden="true">↗</span></div>
+        <div class="record-detail"><span id="hero-tags">Hypnotic techno</span><span>Headphones recommended</span></div>
+      </div>
+    </section>
+
+    <section class="schedule-strip" id="schedule" aria-labelledby="schedule-title">
+      <div class="shell schedule-inner">
+        <div class="schedule-heading"><span class="small-label" id="schedule-title">The weekly session</span><span class="schedule-notice" id="schedule-notice">Schedule to be confirmed</span></div>
+        <div class="schedule-reference"><p id="reference-slot">Friday, 21:00</p><span>CET / CEST <span aria-hidden="true">·</span> Europe/Berlin</span></div>
+        <div class="schedule-local"><span class="small-label">In your timezone</span><time id="local-slot">Finding your local time…</time></div>
+        <a href="#community" class="text-link">Catch us on Twitch <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="mixes-section shell section-space" id="mixes" aria-labelledby="mixes-title">
+      <div class="section-heading"><div><p class="small-label">From the archive</p><h2 id="mixes-title">Stay a little longer.</h2></div><a href="#community" class="text-link" data-social="mixcloud">More on Mixcloud <span aria-hidden="true">↗</span></a></div>
+      <p class="section-intro" id="mixes-intro">Preview selections. Our first mixes are coming soon.</p>
+      <p class="privacy-note"><svg width="13" height="15" viewBox="0 0 13 15" aria-hidden="true"><path d="M3 6V4a3.5 3.5 0 0 1 7 0v2M1.5 6.5h10v7h-10z" fill="none" stroke="currentColor" stroke-width="1.3"/></svg> Players load only when you press play. This connects to Mixcloud, which may use cookies. <a href="#privacy">Privacy details</a></p>
+      <div class="mix-grid" id="mix-list" aria-label="Latest mixes"><p class="loading-note">Loading the selections…</p></div>
+      <noscript><p class="notice">Enable JavaScript to see the mix players and local schedule. You can still reach us at <a href="mailto:hello@elektrowave.net">hello@elektrowave.net</a>.</p></noscript>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="shell about-inner">
+        <div><p class="small-label">A little off-centre</p><h2 id="about-title">A small station.<br>A wide-open signal.</h2></div>
+        <div class="about-copy"><p class="about-lead">For the love of the next record.</p><p id="station-bio">Elektrowave is an independent electronic-music project run by a DJ in the US, with an ear turned toward the late hours in Europe. A space for considered selections, patient blends, and finding something you didn’t know you needed to hear.</p><p>Put a mix on. Settle in. You’re in good company.</p><a href="mailto:hello@elektrowave.net" class="text-link">Say hello <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="community-section shell section-space" id="community" aria-labelledby="community-title">
+      <div class="section-heading"><div><p class="small-label">Outside the booth</p><h2 id="community-title">Keep the signal going.</h2></div><p class="community-intro">Come for a set.<br>Stay for the people.</p></div>
+      <div class="community-grid">
+        <div class="community-follow"><h3>Find us in your orbit.</h3><p>Mixes, live sessions, and conversations that outlast the last track.</p><div class="social-list"><a href="#community" data-social="mixcloud">Mixcloud <span aria-hidden="true">↗</span></a><a href="#community" data-social="twitch">Twitch <span aria-hidden="true">↗</span></a><a href="#community" data-social="instagram">Instagram <span aria-hidden="true">↗</span></a><a href="#community" data-social="discord">Discord <span aria-hidden="true">↗</span></a></div></div>
+        <div class="community-support"><span class="support-mark" aria-hidden="true">✳</span><h3>Good things grow<br>with a little support.</h3><p>Help keep this independent station on the air. Every contribution goes back into the music.</p><div class="support-actions"><a class="button button-primary" href="#community" data-social="kofi">Support on Ko-fi <span aria-hidden="true">↗</span></a><a class="text-link" href="#community" data-social="patreon">Patreon <span aria-hidden="true">↗</span></a></div></div>
+      </div>
+    </section>
+
+    <section class="contact-section shell" id="contact" aria-labelledby="contact-title"><div><p class="small-label" id="contact-title">Bookings, ideas, or just a good record</p><a class="contact-email" href="mailto:hello@elektrowave.net">hello@elektrowave.net <span aria-hidden="true">↗</span></a></div><span class="contact-symbol" aria-hidden="true">(( ew ))</span></section>
+    <aside id="privacy" class="privacy-details shell" aria-labelledby="privacy-title"><h2 id="privacy-title">Your listening, your choice.</h2><p>This site has no analytics or cookies of its own. No Mixcloud player or player script loads until you choose a mix. That choice connects you to Mixcloud, which can process your IP address and set its own cookies. Close a player to stop that embed. Your choice is not stored between visits.</p></aside>
+  </main>
+
+  <footer class="site-footer shell"><a class="footer-wordmark" href="#">elektrowave<span aria-hidden="true">.</span></a><div><p>© <span id="year">2026</span> Elektrowave</p><p>Mixes streamed via Mixcloud, which handles track licensing.</p></div><a class="text-link" href="#privacy">Privacy</a></footer>
+  <p class="site-status" id="site-status" role="status" aria-live="polite" aria-atomic="true"></p>
+</body>
+</html>

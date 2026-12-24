@@ -1,0 +1,7 @@
+# Canonical homepage path.
+/index.html / 301
+
+# www -> apex: configure a Cloudflare Single Redirect for www.elektrowave.net.
+# Pages _redirects does not support source-host matching. See README.md for the
+# exact 301 rule, including path and query preservation. Do not put a catch-all
+# path redirect to the apex here: it would also match the apex and create a loop.

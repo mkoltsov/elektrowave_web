@@ -1,0 +1,9 @@
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://widget.mixcloud.com; style-src 'self'; img-src 'self' data:; font-src 'self'; frame-src https://www.mixcloud.com https://mixcloud.com https://player-widget.mixcloud.com; connect-src 'self'; media-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), autoplay=(self "https://www.mixcloud.com" "https://mixcloud.com" "https://player-widget.mixcloud.com")
+
+/mixes.json
+  Cache-Control: public, max-age=0, must-revalidate
