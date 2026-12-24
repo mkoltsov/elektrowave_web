@@ -135,7 +135,6 @@ function loadWidgetAPI() {
 function closePlayer(view, restoreFocus = false) {
   view.iframe?.remove();
   view.close?.remove();
-  view.fallback?.remove();
   view.iframe = null;
   view.widget = null;
   view.play.hidden = false;
@@ -182,14 +181,6 @@ async function playMix(view) {
   close.addEventListener('click', () => closePlayer(view, true));
   view.close = close;
   view.media.append(close);
-  const fallback = document.createElement('a');
-  fallback.className = 'mix-fallback';
-  fallback.href = url;
-  fallback.target = '_blank';
-  fallback.rel = 'noopener noreferrer external';
-  fallback.textContent = 'Open this mix on Mixcloud';
-  view.fallback = fallback;
-  view.card.append(fallback);
   view.message.textContent = 'Connecting to Mixcloud…';
   try {
     const api = await loadWidgetAPI();
@@ -252,6 +243,18 @@ function createMix(mix, index) {
   const message = element('p', 'mix-message');
   message.setAttribute('role', 'status');
   card.append(media, meta, title, tags, message);
+  if (typeof mix.description === 'string' && mix.description.trim()) {
+    card.insertBefore(element('p', 'mix-description', mix.description), tags);
+  }
+  const url = mixcloudURL(mix.mixcloudUrl);
+  if (url) {
+    const link = element('a', 'mix-fallback', 'Open on Mixcloud ↗');
+    link.href = url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer external';
+    link.setAttribute('aria-label', `Open ${mix.title} on Mixcloud`);
+    card.append(link);
+  }
   const view = { mix, card, media, play, message };
   play.addEventListener('click', () => { void playMix(view); });
   views.set(mix.id, view);
@@ -279,7 +282,7 @@ async function init() {
     const config = await response.json();
     if (!Array.isArray(config.mixes) || !config.mixes.length || !config.mixes.every(validMix) ||
         new Set(config.mixes.map(mix => mix.id)).size !== config.mixes.length) throw new Error('Mix data invalid');
-    const mixes = [...config.mixes].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6);
+    const mixes = [...config.mixes].sort((a, b) => b.date.localeCompare(a.date));
     const fragment = document.createDocumentFragment();
     for (const [index, mix] of mixes.entries()) fragment.append(createMix(mix, index).card);
     list.replaceChildren(fragment);
@@ -307,3 +310,4 @@ async function init() {
 }
 
 void init();
+

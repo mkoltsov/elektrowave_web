@@ -1,20 +1,145 @@
 {
-  "_TODO": "This is the single content/config file. Replace every TODO URL below with an owned destination. The three mixes, artwork titles/dates, bio and Friday slot are previews: replace/confirm them before publishing. Set sample:false on real mixes and schedule.confirmed:true only after confirming the slot.",
+  "_TODO": "Verified releases are live on Mixcloud. Unconfigured social/support links remain marked TODO. The weekly live slot remains unconfirmed.",
   "station": {
-    "bio": "Elektrowave is an independent electronic-music project run by a DJ in the US, with an ear turned toward the late hours in Europe. A space for considered selections, patient blends, and finding something you didn’t know you needed to hear."
+    "bio": "Elektrowave is an independent electronic-music project exploring techno, minimal, house, electro, breakbeat and drum & bass. Hour-long selections for the hours in between, with full tracklists on Mixcloud."
   },
   "links": {
-    "mixcloud": "TODO_MIXCLOUD_PROFILE_URL",
+    "mixcloud": "https://www.mixcloud.com/elektrowave/",
     "twitch": "TODO_TWITCH_CHANNEL_URL",
     "instagram": "TODO_INSTAGRAM_PROFILE_URL",
     "discord": "TODO_DISCORD_INVITE_URL",
     "kofi": "TODO_KOFI_PAGE_URL",
     "patreon": "TODO_PATREON_PAGE_URL"
   },
-  "schedule": { "dayOfWeek": 5, "hour": 21, "minute": 0, "timeZone": "Europe/Berlin", "confirmed": false },
+  "schedule": {
+    "dayOfWeek": 5,
+    "hour": 21,
+    "minute": 0,
+    "timeZone": "Europe/Berlin",
+    "confirmed": false
+  },
   "mixes": [
-    { "id": "after-hours", "title": "After hours", "mixcloudUrl": "TODO_MIXCLOUD_MIX_URL_01", "date": "2026-12-20", "tags": ["Hypnotic techno", "Late hours"], "cover": "assets/mix-01.svg", "coverAlt": "Displaced cyan phase rings on a near-black record sleeve", "sample": true },
-    { "id": "a-deeper-state", "title": "A deeper state", "mixcloudUrl": "TODO_MIXCLOUD_MIX_URL_02", "date": "2026-12-13", "tags": ["Deep house", "Slow burners"], "cover": "assets/mix-02.svg", "coverAlt": "A folded field of cyan signal lines on a near-black record sleeve", "sample": true },
-    { "id": "before-sunrise", "title": "Before sunrise", "mixcloudUrl": "TODO_MIXCLOUD_MIX_URL_03", "date": "2026-12-06", "tags": ["Electro", "Leftfield"], "cover": "assets/mix-03.svg", "coverAlt": "Crossing cyan orbital ellipses on a near-black record sleeve", "sample": true }
+    {
+      "id": "2026-12-23-house-b",
+      "title": "Grandfather Mountain | House",
+      "date": "2026-12-23",
+      "tags": [
+        "House",
+        "Electronic",
+        "DJ Mix"
+      ],
+      "description": "A house selection named for Grandfather Mountain. Broad horizons and a patient climb shape the idea behind this hour: music for watching the light change.",
+      "mixcloudUrl": "https://www.mixcloud.com/elektrowave/grandfather-mountain-house/",
+      "cover": "assets/mix-02.svg",
+      "coverAlt": "Abstract electronic record sleeve artwork",
+      "sample": false
+    },
+    {
+      "id": "2026-12-23-house-a",
+      "title": "Blue Ridge Parkway | House",
+      "date": "2026-12-23",
+      "tags": [
+        "House",
+        "Electronic",
+        "DJ Mix"
+      ],
+      "description": "A house journey inspired by the North Carolina stretch of the Blue Ridge Parkway. Rolling horizons, room to breathe and an hour-long route through the record collection.",
+      "mixcloudUrl": "https://www.mixcloud.com/elektrowave/blue-ridge-parkway-house/",
+      "cover": "assets/mix-02.svg",
+      "coverAlt": "Abstract electronic record sleeve artwork",
+      "sample": false
+    },
+    {
+      "id": "2026-12-23-electro-b",
+      "title": "Bodie Island | Electro",
+      "date": "2026-12-23",
+      "tags": [
+        "Electro",
+        "Electronic",
+        "DJ Mix"
+      ],
+      "description": "Named for the Bodie Island Light Station, this electro selection follows the idea of a beacon after dark. An hour of electronic connections, angles and forward motion.",
+      "mixcloudUrl": "https://www.mixcloud.com/elektrowave/bodie-island-electro/",
+      "cover": "assets/mix-03.svg",
+      "coverAlt": "Abstract electronic record sleeve artwork",
+      "sample": false
+    },
+    {
+      "id": "2026-12-23-electro-a",
+      "title": "Cape Hatteras | Electro",
+      "date": "2026-12-23",
+      "tags": [
+        "Electro",
+        "Electronic",
+        "DJ Mix"
+      ],
+      "description": "An electro session inspired by Cape Hatteras, where the Outer Banks meet the Atlantic. Coastal distance, clean lines and a signal aimed toward the horizon.",
+      "mixcloudUrl": "https://www.mixcloud.com/elektrowave/cape-hatteras-electro/",
+      "cover": "assets/mix-03.svg",
+      "coverAlt": "Abstract electronic record sleeve artwork",
+      "sample": false
+    },
+    {
+      "id": "2026-12-23-breakbeat-dnb-b",
+      "title": "Jockey's Ridge | Breakbeat & Drum and Bass",
+      "date": "2026-12-23",
+      "tags": [
+        "Breakbeat",
+        "Drum and Bass",
+        "Electronic",
+        "DJ Mix"
+      ],
+      "description": "A breakbeat and drum & bass selection named for the shifting dunes of Jockey's Ridge. Wind-shaped contours and open space provide the image for an hour of broken rhythms.",
+      "mixcloudUrl": "https://www.mixcloud.com/elektrowave/jockeys-ridge-breakbeat-drum-and-bass/",
+      "cover": "assets/mix-01.svg",
+      "coverAlt": "Abstract electronic record sleeve artwork",
+      "sample": false
+    },
+    {
+      "id": "2026-12-23-breakbeat-dnb-a",
+      "title": "Looking Glass Falls | Breakbeat & Drum and Bass",
+      "date": "2026-12-23",
+      "tags": [
+        "Breakbeat",
+        "Drum and Bass",
+        "Electronic",
+        "DJ Mix"
+      ],
+      "description": "A breakbeat and drum & bass journey inspired by Looking Glass Falls in Pisgah National Forest. The theme is motion: changing patterns, gathering momentum and letting the rhythm carry you.",
+      "mixcloudUrl": "https://www.mixcloud.com/elektrowave/looking-glass-falls-breakbeat-drum-and-bass/",
+      "cover": "assets/mix-01.svg",
+      "coverAlt": "Abstract electronic record sleeve artwork",
+      "sample": false
+    },
+    {
+      "id": "2026-12-23-techno-b",
+      "title": "Pilot Mountain | Techno",
+      "date": "2026-12-23",
+      "tags": [
+        "Techno",
+        "Electronic",
+        "DJ Mix"
+      ],
+      "description": "A techno selection named for Pilot Mountain's unmistakable outline. Built around forward motion and a clear horizon: one hour to find a rhythm and stay with it.",
+      "mixcloudUrl": "https://www.mixcloud.com/elektrowave/pilot-mountain-techno/",
+      "cover": "assets/mix-01.svg",
+      "coverAlt": "Abstract electronic record sleeve artwork",
+      "sample": false
+    },
+    {
+      "id": "2026-12-23-techno-a",
+      "title": "Linville Gorge | Techno",
+      "date": "2026-12-23",
+      "tags": [
+        "Techno",
+        "Electronic",
+        "DJ Mix"
+      ],
+      "description": "A techno journey inspired by the depth and winding contours of Linville Gorge. A steady pulse, patient transitions and a sense of moving further into the landscape.",
+      "mixcloudUrl": "https://www.mixcloud.com/elektrowave/linville-gorge-techno/",
+      "cover": "assets/mix-01.svg",
+      "coverAlt": "Abstract electronic record sleeve artwork",
+      "sample": false
+    }
   ]
 }

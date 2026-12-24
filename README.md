@@ -15,34 +15,30 @@ python3 -m http.server 8765 --bind 127.0.0.1
 Open `http://127.0.0.1:8765/`. Stop the server with Ctrl+C. Use a local server
 rather than a `file://` URL so the browser can read `mixes.json`.
 
-## Publish a mix
+## Release content
 
-**`mixes.json` is the single content/configuration file.** Its `_TODO` note names
-the remaining launch work. All placeholder player and social URLs are marked
-`TODO_…` there. No real third-party account or audio has been added.
+`mixes.json` is the single content/configuration file. The application displays
+all releases, newest first by date, and uses the newest for the hero. There is
+no fixed archive limit, so future releases do not hide the existing selections.
+Release destinations are verified published Mixcloud shows. Add only verified
+destinations.
 
-Add one object to the `mixes` array, for example:
+Each release uses a unique lowercase `id`, title, valid `YYYY-MM-DD` date,
+`tags` array, existing local cover path and an actual verified Mixcloud mix URL
+(profile plus mix slug, not a profile or iframe URL). An optional `description`
+string appears as plain text. Set `sample: false` for actual releases.
+Descriptions, titles and tags are never rendered as HTML.
 
-```json
-{ "id": "new-selection", "title": "New selection", "mixcloudUrl": "https://www.mixcloud.com/YOUR_PROFILE/YOUR_MIX/", "date": "2027-01-08", "tags": ["Techno", "Electro"], "cover": "assets/new-cover.webp", "coverAlt": "Describe the cover artwork", "sample": false }
-```
+Every valid Mixcloud release has a direct external link, including before the
+widget is loaded and after it is closed. Only HTTPS Mixcloud profile/mix paths
+are accepted. Placeholder or invalid URLs create no external release link.
+Reuse the existing public repository artwork; no media upload or build step is
+required to update metadata.
 
-- Use a unique lowercase `id`, a real `YYYY-MM-DD` date, and the Mixcloud mix URL
-  (profile plus mix slug, not a profile URL or an iframe URL).
-- The newest date becomes the hero's latest mix. Up to six newest mixes display.
-  Existing covers can be reused, or put an owned SVG/PNG/JPEG/WebP in `assets/`.
-- New entries follow the same one-object-per-line format as the preview entries.
-  Use descriptive alternative text. Replace/remove the three preview selections
-  and set `sample` to `false` on real releases.
-- The Mixcloud/social/support destinations are all in `links`. Replace each
-  `TODO_…` with its actual HTTPS URL. Unconfigured destinations show a coming-soon
-  message and never open a fake profile or request a player.
-- Update `station.bio` and confirm the weekly slot in `schedule`. The default
-  Friday 21:00 slot is explicitly marked unconfirmed. Set `confirmed: true` only
-  when it is real. `dayOfWeek` uses Sunday=0 through Saturday=6. Keep
-  `timeZone: "Europe/Berlin"`; this applies CET in winter and CEST in summer.
-
-No HTML edits or helper scripts are needed to add a mix or change these links.
+The `links` object holds verified social/support destinations. Leave unknown
+accounts unconfigured rather than inventing profiles. The weekly Berlin slot
+remains explicitly unconfirmed until the owner confirms it; do not change it as
+part of release publication. `dayOfWeek` uses Sunday=0 through Saturday=6.
 
 ## Visual direction: Swiss Terminal
 
@@ -62,10 +58,10 @@ the visual configuration. Structural and responsive rules consume its tokens:
   for the slim blinking bar. Reduced motion makes it static.
 - Cards: `--card-*` and hero/mix/support overrides; artwork and focus treatment
   have separate tokens. The existing mix covers remain unchanged content,
-  preserving the descriptions in the unchanged `mixes.json`.
+  while titles and descriptions come from `mixes.json`.
 
 Mix selection metadata displays filename-style labels derived from the existing
-IDs. Mix titles and data stay unchanged. Page controls have blue focus rings;
+IDs. Release data remains separate from the visual theme. Page controls have blue focus rings;
 controls over dark cover artwork use a contrasting light ring.
 
 The header logo, favicon, hero record and 1200×630 social card match the hybrid.
@@ -83,60 +79,33 @@ The hero's Listen button loads the newest mix's widget and requests playback
 through the official widget API after its ready signal. Browser playback policy,
 blocked embeds, connectivity and Mixcloud availability can still require a play
 press inside the widget. The UI provides the player controls and a direct
-Mixcloud link if automatic playback fails. Opening another mix removes the
+Mixcloud link on every configured card. Opening another mix removes the
 previous iframe; Close player removes it and restores keyboard focus.
 
 Local checks use a stub player to exercise consent, one-player-at-a-time behavior
 and playback commands **without fetching or playing third-party music**. Add
-owned real links and test their actual Mixcloud playback before public launch.
+verified real links during integration. Local stub checks establish UI behavior,
+not availability or playback of the published release URLs.
 
-## Cloudflare Pages
+## Publishing: GitOps only
 
-Nothing has been pushed, deployed, purchased or configured externally.
+The publication source is `mkoltsov/elektrowave_web`. Its existing GitOps
+integration deploys the static site to `https://elektrowave.net/` automatically.
+There is no framework, build command or separate compilation step.
 
-### Connect a repository
+Prepare and review local changes first. The integrating session must supply the
+actual verified Mixcloud URLs in `mixes.json`, verify the public links and check
+that all configured releases have the correct descriptions, artwork, genres and dates
+before committing or pushing the release. Keep private checks, credentials,
+source records and account/session details outside the repository.
 
-When ready, create/connect the desired repository in Cloudflare Pages yourself.
-Choose no framework, leave the build command empty, and use this folder as the
-build output directory (`.` when it is the repository root). The folder is the
-site; there is no compilation step. Follow Cloudflare's current dashboard labels
-if they differ.
+Use the existing GitHub deployment path only. Do not perform direct uploads,
+change hosting accounts, alter domain/email settings, or create another hosting
+project as part of a release update. Publication is not established by a local
+preview: the integrator verifies the resulting production page separately.
 
-### Optional direct upload
-
-If Wrangler is already available in your own environment, the equivalent manual
-deployment from this directory is:
-
-```sh
-npx wrangler pages deploy . --project-name elektrowave
-```
-
-This is documentation only, not part of the local setup or verification. It
-requires your own Cloudflare authentication/project and may prompt you. No npm
-command or dependency installation was run to build this site.
-
-### Domain and email
-
-1. In the Pages project's Custom domains, add `elektrowave.net` and follow the
-   required DNS steps. Add `www.elektrowave.net` as well if using it.
-2. Configure a Cloudflare **Single Redirect rule** on the zone:
-   - Match expression: `(http.host eq "www.elektrowave.net")`.
-   - Dynamic destination expression:
-     `concat("https://elektrowave.net", http.request.uri.path)`.
-   - Status: **301**. **Preserve query string**: enabled.
-   - Enable HTTPS for the custom domains and verify path/query preservation.
-3. `_redirects` normalizes `/index.html` to `/`. **Pages `_redirects` cannot match
-   source hostnames.** Therefore the www rule above must be configured in
-   Cloudflare, not represented as an unsupported host rule in that file. An
-   unconditional `/*` apex redirect would cause a redirect loop and is not used.
-4. In Cloudflare Email Routing, configure `misha@elektrowave.net` to forward to
-   the owner's chosen mailbox, complete destination verification, and apply the
-   DNS records Cloudflare requests. Test delivery and replies. Bookings use that
-   same address. No mailbox or routing account was created here.
-
-The production canonical/OG URLs and sitemap already use
-`https://elektrowave.net/`. `assets/og-image.png` is a 1200×630 local original
-share card; the editable source is `assets/og-image.svg`.
+The production canonical/OG URLs and sitemap use `https://elektrowave.net/`.
+Existing public artwork and the approved Swiss Terminal design remain intact.
 
 ## Security and hosting notes
 
@@ -152,18 +121,16 @@ server does not implement those files; the browser checks separately exercise
 the supplied policy with local response headers. Production domain redirects,
 email routing and real media remain launch checks, not locally proven services.
 
-## Local verification
+## Verification
 
-The final viewport screenshots are `screenshots/final-mobile-375.png` and
-`screenshots/final-desktop-1440.png`; matching 404 captures also use `final-`. `checks/results.json`
-records the actual functional/browser checks. The check scripts use existing
-Python tooling and attach only to a new tab in the already-running managed
-Brave at `127.0.0.1:9222`; they never launch another browser/profile. They do not
-need to run or be installed to serve the site. See `DONE.md` for exact results,
-review status (`checks/REVIEW-FINAL.md`), the local commit and remaining TODOs.
+Run browser checks against a local server with fixture metadata and a stub
+widget. Cover all ten cards, safe external links, literal descriptions,
+consent-before-load, only one iframe at a time, close/focus restoration,
+keyboard activation, mobile layout, blocked-player fallback and invalid URLs.
+Block all third-party requests during those checks; do not fetch or play music.
+The supplied CSP must also be exercised, since Python's default static server
+does not apply `_headers` automatically.
 
-Official references checked:
-
-- [Mixcloud widget API source](https://widget.mixcloud.com/media/js/widgetApi.js)
-- [Cloudflare Pages headers](https://developers.cloudflare.com/pages/configuration/headers/)
-- [Cloudflare Pages redirects](https://developers.cloudflare.com/pages/configuration/redirects/)
+Keep validation scripts, screenshots and detailed results outside this public
+repository. Stub results do not verify actual Mixcloud releases; live URL/data
+and deployed-site checks belong to the integrating session.
