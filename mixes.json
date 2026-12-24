@@ -20,6 +20,21 @@
   },
   "mixes": [
     {
+      "id": "2026-12-23-minimal-a",
+      "title": "Eno River | Minimal",
+      "date": "2026-12-23",
+      "description": "A minimal selection inspired by the Eno River: small details, open space and an unhurried current. An hour for settling in and following the quieter turns.",
+      "tags": [
+        "Minimal",
+        "Electronic",
+        "DJ Mix"
+      ],
+      "cover": "assets/mix-01.svg",
+      "coverAlt": "Elektrowave electronic music sleeve",
+      "sample": false,
+      "mixcloudUrl": "https://www.mixcloud.com/elektrowave/eno-river-minimal/"
+    },
+    {
       "id": "2026-12-23-house-b",
       "title": "Grandfather Mountain | House",
       "date": "2026-12-23",
