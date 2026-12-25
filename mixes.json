@@ -20,6 +20,21 @@
   },
   "mixes": [
     {
+      "id": "2026-12-25-techno-a",
+      "title": "Linville Gorge | Techno | 25 December 2026",
+      "date": "2026-12-25",
+      "description": "Inspired by Linville Gorge, North Carolina. A steady pulse, patient transitions and a sense of moving further into the landscape.",
+      "tags": [
+        "Techno",
+        "Electronic",
+        "DJ Mix"
+      ],
+      "cover": "assets/mix-01.svg",
+      "coverAlt": "Elektrowave electronic music sleeve",
+      "sample": false,
+      "mixcloudUrl": "https://www.mixcloud.com/elektrowave/linville-gorge-techno-25-december-2026/"
+    },
+    {
       "id": "2026-12-23-minimal-b",
       "title": "Umstead | Minimal",
       "date": "2026-12-23",
@@ -152,21 +167,6 @@
       ],
       "description": "A techno selection named for Pilot Mountain's unmistakable outline. Built around forward motion and a clear horizon: one hour to find a rhythm and stay with it.",
       "mixcloudUrl": "https://www.mixcloud.com/elektrowave/pilot-mountain-techno/",
-      "cover": "assets/mix-01.svg",
-      "coverAlt": "Abstract electronic record sleeve artwork",
-      "sample": false
-    },
-    {
-      "id": "2026-12-23-techno-a",
-      "title": "Linville Gorge | Techno",
-      "date": "2026-12-23",
-      "tags": [
-        "Techno",
-        "Electronic",
-        "DJ Mix"
-      ],
-      "description": "A techno journey inspired by the depth and winding contours of Linville Gorge. A steady pulse, patient transitions and a sense of moving further into the landscape.",
-      "mixcloudUrl": "https://www.mixcloud.com/elektrowave/linville-gorge-techno/",
       "cover": "assets/mix-01.svg",
       "coverAlt": "Abstract electronic record sleeve artwork",
       "sample": false
