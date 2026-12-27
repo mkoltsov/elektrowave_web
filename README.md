@@ -35,9 +35,13 @@ are accepted. Placeholder or invalid URLs create no external release link.
 Reuse the existing public repository artwork; no media upload or build step is
 required to update metadata.
 
-The `links` object holds verified social/support destinations. Leave unknown
-accounts unconfigured rather than inventing profiles. The weekly Berlin slot
-remains explicitly unconfirmed until the owner confirms it; do not change it as
+The `links` object holds the ready Mixcloud, SoundCloud, YouTube, Discord,
+Ko-fi and Patreon destinations. The community section has direct HTML links as
+well as matching `data-social` bindings. Keep both in sync when changing a URL.
+Unconfigured social links are hidden by the binding function. Only show ready
+accounts; excluded or unavailable channels are omitted.
+Ko-fi uses a follow action and Patreon links to its free creator page.
+The weekly Berlin slot remains explicitly unconfirmed until the owner confirms it; do not change it as
 part of release publication. `dayOfWeek` uses Sunday=0 through Saturday=6.
 
 ## Visual direction: Swiss Terminal

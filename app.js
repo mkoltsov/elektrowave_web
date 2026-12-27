@@ -91,17 +91,14 @@ function renderSchedule(schedule) {
 function bindSocialLinks(links) {
   for (const anchor of document.querySelectorAll('[data-social]')) {
     const url = configuredURL(links?.[anchor.dataset.social]);
+    anchor.hidden = !url;
     if (url) {
       anchor.href = url.href;
       anchor.target = '_blank';
       anchor.rel = 'noopener noreferrer external';
+      anchor.removeAttribute('aria-disabled');
     } else {
-      anchor.setAttribute('aria-disabled', 'true');
-      anchor.title = 'Coming soon';
-      anchor.addEventListener('click', event => {
-        event.preventDefault();
-        announce('This link is coming soon. Say hello at misha@elektrowave.net.');
-      });
+      anchor.removeAttribute('href');
     }
   }
 }

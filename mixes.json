@@ -1,15 +1,15 @@
 {
-  "_TODO": "Verified releases are live on Mixcloud. Unconfigured social/support links remain marked TODO. The weekly live slot remains unconfirmed.",
+  "_TODO": "The weekly live slot remains unconfirmed.",
   "station": {
     "bio": "Elektrowave is an independent electronic-music project exploring techno, minimal, house, electro, breakbeat and drum & bass. Hour-long selections for the hours in between, with full tracklists on Mixcloud."
   },
   "links": {
     "mixcloud": "https://www.mixcloud.com/elektrowave/",
-    "twitch": "TODO_TWITCH_CHANNEL_URL",
-    "instagram": "TODO_INSTAGRAM_PROFILE_URL",
-    "discord": "TODO_DISCORD_INVITE_URL",
-    "kofi": "TODO_KOFI_PAGE_URL",
-    "patreon": "TODO_PATREON_PAGE_URL"
+    "youtube": "https://www.youtube.com/@elektrowave",
+    "soundcloud": "https://soundcloud.com/elektrowaveradio",
+    "discord": "https://discord.gg/J5Gkfn2r6b",
+    "kofi": "https://ko-fi.com/elektrowave",
+    "patreon": "https://www.patreon.com/c/elektrowave"
   },
   "schedule": {
     "dayOfWeek": 5,
