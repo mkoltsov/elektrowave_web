@@ -270,6 +270,8 @@ h1 { font-family: var(--font-display); margin: 0 0 2rem -.065em; font-size: var(
 .community-support { position: relative; padding: 2rem; background: var(--support-surface); border: var(--support-border); border-top: 1px solid var(--line); border-radius: var(--support-radius); box-shadow: var(--support-shadow); }
 .support-mark { position: absolute; top: 1.7rem; right: 1.8rem; color: var(--accent); font-size: var(--text-support-mark); line-height: var(--leading-tight); }
 .community-support h3 { font-family: var(--font-display); font-size: var(--text-support-title); margin-bottom: 1rem; padding-right: 1.5rem; }
+.support-banner { display: block; margin-top: 1.5rem; }
+.support-banner img { width: 100%; height: auto; }
 .support-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.4rem; margin-top: 1.5rem; }
 .support-actions .button { font-size: var(--text-button-small); }
 [aria-disabled="true"] { opacity: var(--disabled-opacity); }

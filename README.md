@@ -40,7 +40,10 @@ Ko-fi and Patreon destinations. The community section has direct HTML links as
 well as matching `data-social` bindings. Keep both in sync when changing a URL.
 Unconfigured social links are hidden by the binding function. Only show ready
 accounts; excluded or unavailable channels are omitted.
-Ko-fi uses a follow action and Patreon links to its free creator page.
+Ko-fi uses a support action and Patreon links to its free creator page. The
+support card uses the unchanged original JPEG downloaded from Ko-fi's promotion
+tools, served locally from `assets/kofi/`. It links directly to the support page;
+no third-party widget, tracking script or external image request is added.
 The weekly Berlin slot remains explicitly unconfirmed until the owner confirms it; do not change it as
 part of release publication. `dayOfWeek` uses Sunday=0 through Saturday=6.
 
