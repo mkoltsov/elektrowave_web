@@ -20,6 +20,21 @@
   },
   "mixes": [
     {
+      "id": "2026-12-27-electro-a",
+      "title": "Cape Hatteras | Electro | 27 December 2026",
+      "date": "2026-12-27",
+      "description": "Inspired by Cape Hatteras, North Carolina. Coastal distance, clean lines and a signal aimed toward the horizon.",
+      "tags": [
+        "Electro",
+        "Electronic",
+        "DJ Mix"
+      ],
+      "cover": "assets/mix-01.svg",
+      "coverAlt": "Elektrowave electronic music sleeve",
+      "sample": false,
+      "mixcloudUrl": "https://www.mixcloud.com/elektrowave/cape-hatteras-electro-27-december-2026/"
+    },
+    {
       "id": "2026-12-27-minimal-a",
       "title": "Eno River | Minimal | 27 December 2026",
       "date": "2026-12-27",
@@ -105,21 +120,6 @@
       ],
       "description": "Named for the Bodie Island Light Station, this electro selection follows the idea of a beacon after dark. An hour of electronic connections, angles and forward motion.",
       "mixcloudUrl": "https://www.mixcloud.com/elektrowave/bodie-island-electro/",
-      "cover": "assets/mix-03.svg",
-      "coverAlt": "Abstract electronic record sleeve artwork",
-      "sample": false
-    },
-    {
-      "id": "2026-12-23-electro-a",
-      "title": "Cape Hatteras | Electro",
-      "date": "2026-12-23",
-      "tags": [
-        "Electro",
-        "Electronic",
-        "DJ Mix"
-      ],
-      "description": "An electro session inspired by Cape Hatteras, where the Outer Banks meet the Atlantic. Coastal distance, clean lines and a signal aimed toward the horizon.",
-      "mixcloudUrl": "https://www.mixcloud.com/elektrowave/cape-hatteras-electro/",
       "cover": "assets/mix-03.svg",
       "coverAlt": "Abstract electronic record sleeve artwork",
       "sample": false
