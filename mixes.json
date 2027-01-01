@@ -112,19 +112,19 @@
       "sample": false
     },
     {
-      "id": "2026-12-23-electro-b",
-      "title": "Bodie Island | Electro",
-      "date": "2026-12-23",
+      "id": "2027-01-01-electro-b",
+      "title": "Elektrowave | Electro | Blue Ridge Parkway | 2027-01-01",
+      "date": "2027-01-01",
+      "description": "A continuous selection of electronic music.",
       "tags": [
         "Electro",
         "Electronic",
         "DJ Mix"
       ],
-      "description": "Named for the Bodie Island Light Station, this electro selection follows the idea of a beacon after dark. An hour of electronic connections, angles and forward motion.",
-      "mixcloudUrl": "https://www.mixcloud.com/elektrowave/bodie-island-electro/",
       "cover": "assets/mix-03.svg",
-      "coverAlt": "Abstract electronic record sleeve artwork",
-      "sample": false
+      "coverAlt": "Elektrowave electronic music sleeve",
+      "sample": false,
+      "mixcloudUrl": "https://www.mixcloud.com/elektrowave/elektrowave-electro-blue-ridge-parkway-2027-01-01/"
     },
     {
       "id": "2026-12-23-breakbeat-dnb-b",
