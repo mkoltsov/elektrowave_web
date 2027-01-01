@@ -67,10 +67,10 @@
       "mixcloudUrl": "https://www.mixcloud.com/elektrowave/linville-gorge-techno-25-december-2026/"
     },
     {
-      "id": "2026-12-23-minimal-b",
-      "title": "Umstead | Minimal",
-      "date": "2026-12-23",
-      "description": "Named for William B. Umstead State Park, this minimal session takes its cue from woodland paths and the space between footsteps. Subtle movement for the hours in between.",
+      "id": "2027-01-01-minimal-b",
+      "title": "Elektrowave | Minimal | Cape Hatteras Lighthouse | 2027-01-01",
+      "date": "2027-01-01",
+      "description": "A continuous selection of electronic music.",
       "tags": [
         "Minimal",
         "Electronic",
@@ -79,7 +79,7 @@
       "cover": "assets/mix-02.svg",
       "coverAlt": "Elektrowave electronic music sleeve",
       "sample": false,
-      "mixcloudUrl": "https://www.mixcloud.com/elektrowave/umstead-minimal/"
+      "mixcloudUrl": "https://www.mixcloud.com/elektrowave/elektrowave-minimal-cape-hatteras-lighthouse-2027-01-01/"
     },
     {
       "id": "2026-12-23-house-b",
