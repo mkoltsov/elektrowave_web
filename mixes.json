@@ -159,19 +159,19 @@
       "sample": false
     },
     {
-      "id": "2026-12-23-techno-b",
-      "title": "Pilot Mountain | Techno",
-      "date": "2026-12-23",
+      "id": "2027-01-02-techno-b",
+      "title": "Great Smoky Mountains | Techno | 2 January 2027",
+      "date": "2027-01-02",
+      "description": "Techno named for Great Smoky Mountains, North Carolina. An uninterrupted selection for the road ahead.",
       "tags": [
         "Techno",
         "Electronic",
         "DJ Mix"
       ],
-      "description": "A techno selection named for Pilot Mountain's unmistakable outline. Built around forward motion and a clear horizon: one hour to find a rhythm and stay with it.",
-      "mixcloudUrl": "https://www.mixcloud.com/elektrowave/pilot-mountain-techno/",
       "cover": "assets/mix-01.svg",
-      "coverAlt": "Abstract electronic record sleeve artwork",
-      "sample": false
+      "coverAlt": "Elektrowave electronic music sleeve",
+      "sample": false,
+      "mixcloudUrl": "https://www.mixcloud.com/elektrowave/great-smoky-mountains-techno-2-january-2027/"
     }
   ]
 }
